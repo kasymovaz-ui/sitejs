@@ -1,0 +1,335 @@
+/* ====================== HOME WORKS CSS ====================== */
+
+/* Общие стили */
+:root {
+    --orange: #ff6b35;
+    --dark: #0f0f0f;
+    --gray: #1a1a1a;
+    --light: #ffffff;
+    --radius: 16px;
+    --shadow: 0 10px 30px rgba(255, 107, 53, 0.15);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--dark);
+    color: var(--light);
+    line-height: 1.6;
+}
+
+/* Контейнер */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Секции */
+.section {
+    padding: 100px 0;
+    background: var(--dark);
+}
+
+.section__title {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 50px;
+    color: var(--orange);
+    position: relative;
+}
+
+.section__title::after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: var(--orange);
+    border-radius: 2px;
+}
+
+/* Карточки */
+.card {
+    background: var(--gray);
+    border-radius: var(--radius);
+    padding: 40px;
+    box-shadow: var(--shadow);
+    border: 1px solid rgba(255, 107, 53, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* Кнопки */
+.btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+}
+
+.btn-primary { background: var(--orange); color: white; }
+.btn-primary:hover { background: #e55a2b; transform: scale(1.05); }
+
+.btn-accent { background: #ff8c5a; color: white; }
+.btn-accent:hover { background: #ff6b35; }
+
+.btn-success { background: #28a745; }
+.btn-warning { background: #ffc107; color: #212529; }
+.btn-danger { background: #dc3545; }
+
+.btn-start { background: #17a2b8; }
+.btn-stop { background: #6c757d; }
+
+/* Инпуты и селекты */
+.input, .select {
+    padding: 14px 18px;
+    border: 2px solid rgba(255, 107, 53, 0.3);
+    border-radius: 10px;
+    background: #2a2a2a;
+    color: white;
+    font-size: 1rem;
+    margin: 10px 8px;
+    transition: border 0.3s ease;
+}
+
+.input:focus, .select:focus {
+    outline: none;
+    border-color: var(--orange);
+    box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.2);
+}
+
+.select {
+    cursor: pointer;
+}
+
+/* Результаты */
+.result {
+    margin-top: 20px;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--orange);
+    min-height: 30px;
+    display: block;
+}
+
+.mt-3 { margin-top: 16px; }
+
+/* ====================== HW 1: Gmail Checker ====================== */
+.gmail-checker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ====================== HW 1.1: Currency Converter ====================== */
+.currency-converter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.4rem;
+}
+
+.currency-converter span {
+    font-weight: bold;
+    color: var(--orange);
+}
+
+/* ====================== HW 2: Moving Ball on Orbit ====================== */
+.circle-container {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    margin: 40px auto;
+}
+
+.orbit {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 260px;
+    height: 260px;
+    border: 3px dashed var(--orange);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0.4;
+}
+
+.moving-ball {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background: radial-gradient(circle at 30% 30%, #fff, #ff6b35);
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 20px rgba(255, 107, 53, 0.8);
+    transition: none;
+}
+
+.circle-container button {
+    display: block;
+    margin: 20px auto 0;
+}
+
+/* ====================== HW 3: Stopwatch ====================== */
+.stopwatch-card {
+    text-align: center;
+}
+
+.stopwatch-display {
+    font-size: 4.5rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: var(--orange);
+    margin-bottom: 30px;
+    text-shadow: 0 0 10px rgba(255, 107, 53, 0.5);
+}
+
+.stopwatch-controls {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* ====================== PORTFOLIO MODAL ====================== */
+#portfolio-modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(8px);
+}
+
+#portfolio-modal.show {
+    display: block;
+}
+
+.modal__dialog {
+    position: relative;
+    margin: 5% auto;
+    width: 90%;
+    max-width: 800px;
+    background: var(--gray);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(255, 107, 53, 0.3);
+    animation: modalShow 0.4s ease-out;
+}
+
+@keyframes modalShow {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.modal__close {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 2rem;
+    color: white;
+    cursor: pointer;
+    z-index: 10;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 107, 53, 0.3);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.modal__close:hover {
+    background: var(--orange);
+    transform: rotate(90deg);
+}
+
+.modal__title {
+    text-align: center;
+    font-size: 2rem;
+    color: var(--orange);
+    margin-bottom: 30px;
+    padding-top: 20px;
+}
+
+.portfolio {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 30px;
+    align-items: center;
+    justify-content: center;
+}
+
+.portfolio__photo img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--orange);
+    box-shadow: 0 0 30px rgba(255, 107, 53, 0.4);
+}
+
+.portfolio__info {
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+}
+
+.portfolio__info h3 {
+    font-size: 2rem;
+    color: var(--orange);
+    margin-bottom: 10px;
+}
+
+.portfolio__info ul {
+    text-align: left;
+    margin: 20px 0;
+    font-size: 1.1rem;
+}
+
+.portfolio__info a {
+    color: var(--orange);
+    text-decoration: underline;
+}
+
+/* ====================== FOOTER ====================== */
+.footer {
+    padding: 60px 0;
+    text-align: center;
+    background: #000;
+    border-top: 1px solid rgba(255, 107, 53, 0.2);
+}
+
+.footer p {
+    font-size: 1.1rem;
+    color: #aaa;
+}
+
+/* Адаптив */
+@media (max-width: 768px) {
+    .section { padding: 70px 0; }
+    .section__title { font-size: 1.8rem; }
+    .card { padding: 25px; }
+    .stopwatch-display { font-size: 3rem; }
+    .currency-converter { font-size: 1.2rem; }
+    .portfolio { flex-direction: column; }
+}

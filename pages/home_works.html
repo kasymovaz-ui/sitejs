@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои домашние работы | JavaScript</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/core.css">
+    <link rel="stylesheet" href="../css/home_works.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="wrapper">
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="../index.html" class="logo">
+                    <h2>Java<span>Script</span> Lab</h2>
+                </a>
+                <nav class="nav">
+                    <a href="../pages/home_works.html" class="nav__link active">Home Works</a>
+                    <a href="../pages/lessons.html" class="nav__link">Lessons</a>
+                    <a href="#" class="nav__link" id="open-portfolio">Send hw</a>
+                </nav>
+                <button class="btn btn-primary" id="btn-get">Click me!</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HW 1: Gmail Checker -->
+    <section class="section">
+        <div class="container">
+            <h3 class="section__title">HW 1 — Проверка Gmail</h3>
+            <div class="card">
+                <div class="gmail-checker">
+                    <input type="text" id="gmail_input" placeholder="Введите Gmail" class="input">
+                    <button class="btn btn-accent" id="gmail_button">Проверить</button>
+                    <span id="gmail_result" class="result"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HW 1.1: Currency Converter -->
+    <section class="section">
+        <div class="container">
+            <h3 class="section__title">HW 1.1 — Конвертер валют</h3>
+            <div class="card">
+                <div class="currency-converter">
+                    <input type="number" id="amount" placeholder="Сумма" class="input" value="1">
+                    <select id="from-currency" class="select">
+                        <option value="USD">USD</option>
+                        <option value="EUR">EUR</option>
+                        <option value="KZT">KZT</option>
+                        <option value="RUB">RUB</option>
+                    </select>
+                    <span>→</span>
+                    <select id="to-currency" class="select">
+                        <option value="KZT">KZT</option>
+                        <option value="USD">USD</option>
+                        <option value="EUR">EUR</option>
+                        <option value="RUB">RUB</option>
+                    </select>
+                    <button class="btn btn-accent" id="convert-btn">Конвертировать</button>
+                    <div id="convert-result" class="result mt-3"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HW 2: Moving Circle -->
+    <section class="section">
+        <div class="container">
+            <h3 class="section__title">HW 2 — Движение по кругу</h3>
+            <div class="card">
+                <div class="circle-container">
+                    <div class="orbit"></div>
+                    <div class="moving-ball" id="moving-ball"></div>
+                </div>
+                <button class="btn btn-start" id="start-moving">Запустить</button>
+                <button class="btn btn-stop" id="stop-moving">Остановить</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- HW 3: Advanced Stopwatch -->
+    <section class="section">
+        <div class="container">
+            <h3 class="section__title">HW 3 — Секундомер с миллисекундами</h3>
+            <div class="card stopwatch-card">
+                <div class="stopwatch-display">
+                    <span id="minutesS">00</span>:<span id="secondsS">00</span>.<span id="ml-secondsS">00</span>
+                </div>
+                <div class="stopwatch-controls">
+                    <button class="btn btn-success" id="start">Старт</button>
+                    <button class="btn btn-warning" id="stop">Стоп</button>
+                    <button class="btn btn-danger" id="reset">Сброс</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>Made with ❤️ by <strong>Твой Имя</strong> | 2025</p>
+        </div>
+    </footer>
+</div>
+
+<!-- PORTFOLIO MODAL -->
+<div class="modal" id="portfolio-modal">
+    <div class="modal__dialog">
+        <div class="modal__content">
+            <span class="modal__close" id="close-portfolio">&times;</span>
+            <h2 class="modal__title">Моё портфолио</h2>
+            <div class="portfolio">
+                <div class="portfolio__photo">
+                    <img src="../img/photo.jpg" alt="Моё фото" onerror="this.src='https://via.placeholder.com/150'">
+                </div>
+                <div class="portfolio__info">
+                    <h3>Zhaina Kasymova</h3>
+                    <p><strong>Frontend разработчик (junior)</strong></p>
+                    <p>Изучаю JavaScript, HTML, CSS. Выполняю все домашние задания на 100%. Готов к стажировке!</p>
+                    <ul>
+                        <li>Навыки: HTML5, CSS3, JavaScript (ES6+), Git</li>
+                        <li>GitHub: <a href="https://github.com/kasymovaui" target="_blank">github.com/tvoygithub</a></li>
+                        <li>Telegram: @zhannekaa</li>
+                    </ul>
+                    <a href="https://t.me/tvoytelegram" class="btn btn-primary mt-3">Написать в Telegram</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ORIGINAL MODAL (оставляем для пятницы) -->
+<div class="modal" id="contact-modal">
+    <div class="modal_dialog">
+        <div class="modal_content">
+            <div class="modal_close">&times;</div>
+            <div class="modal_title">Мы свяжемся с вами как можно быстрее!</div>
+            <form action="#">
+                <input required placeholder="Ваше имя" name="name" type="text" class="modal_input">
+                <input required placeholder="Ваш номер телефона" name="phone" type="tel" class="modal_input">
+                <button class="btn btn_dark btn_min">Перезвонить мне</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script src="../js/home_works.js"></script>
+<script src="../js/modal.js"></script>
+<script>
+    // Портфолио модалка
+    document.getElementById('open-portfolio').addEventListener('click', (e) => {
+        e.preventDefault();
+        document.getElementById('portfolio-modal').classList.add('show');
+    });
+
+    document.getElementById('close-portfolio').addEventListener('click', () => {
+        document.getElementById('portfolio-modal').classList.remove('show');
+    });
+
+    window.addEventListener('click', (e) => {
+        if (e.target === document.getElementById('portfolio-modal')) {
+            document.getElementById('portfolio-modal').classList.remove('show');
+        }
+    });
+</script>
+
+</body>
+</html>

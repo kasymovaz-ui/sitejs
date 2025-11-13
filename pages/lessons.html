@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Уроки JavaScript | JS Lab</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/core.css">
+    <link rel="stylesheet" href="../css/lessons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="wrapper">
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="../index.html" class="logo">
+                    <h2>Java<span>Script</span> Lab</h2>
+                </a>
+                <nav class="nav">
+                    <a href="../pages/home_works.html" class="nav__link">Home Works</a>
+                    <a href="../pages/lessons.html" class="nav__link active">Lessons</a>
+                    <a href="#" class="nav__link" id="open-portfolio">Send hw</a>
+                </nav>
+                <button class="btn btn-primary" id="btn-get">Click me!</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Phone Checker (Кыргызстан) -->
+    <section class="section">
+        <div class="container">
+            <h3 class="section__title">Проверка номера — Кыргызстан (+996)</h3>
+            <div class="card">
+                <div class="phone-checker">
+                    <input type="text" id="phone_input_kg" placeholder="+996 XXX XX-XX-XX" class="input">
+                    <button class="btn btn-accent" id="phone_button_kg">Проверить</button>
+                    <span id="phone_result_kg" class="result"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phone Checker (Россия) -->
+    <section class="section">
+        <div class="container">
+            <h3 class="section__title">Проверка номера — Россия (+7)</h3>
+            <div class="card">
+                <div class="phone-checker">
+                    <input type="text" id="phone_input_ru" placeholder="+7 922 XXX-XX-XX" class="input">
+                    <button class="btn btn-accent" id="phone_button_ru">Проверить</button>
+                    <span id="phone_result_ru" class="result"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tab Slider -->
+    <section class="section">
+        <div class="container">
+            <h3 class="section__title">Табы — JavaScript уроки</h3>
+            <div class="card tab-slider">
+                <div class="tab-contents">
+                    <div class="tab-content active">
+                        <h4>Делегирование событий</h4>
+                        <p>В JavaScript делегирование событий — это когда мы используем один обработчик событий для группы элементов, вместо того чтобы назначать отдельный обработчик каждому элементу...</p>
+                    </div>
+                    <div class="tab-content">
+                        <h4>classList</h4>
+                        <p>classList в JavaScript — это свойство, которое позволяет нам работать с классами элемента HTML. С помощью classList мы можем добавлять, удалять или проверять наличие классов...</p>
+                    </div>
+                    <div class="tab-content">
+                        <h4>add()</h4>
+                        <p>Метод add позволяет добавить новый класс к списку классов элемента. Например, element.classList.add('new-class')...</p>
+                    </div>
+                    <div class="tab-content">
+                        <h4>remove()</h4>
+                        <p>Метод remove позволяет удалить класс из списка классов элемента. Например, element.classList.remove('old-class')...</p>
+                    </div>
+                    <div class="tab-content">
+                        <h4>contains()</h4>
+                        <p>Метод contains позволяет проверить, содержит ли элемент определенный класс. Он возвращает true, если класс присутствует...</p>
+                    </div>
+                </div>
+                <div class="tab-items">
+                    <div class="tab-item active" data-tab="0">Делегирование событий</div>
+                    <div class="tab-item" data-tab="1">classList</div>
+                    <div class="tab-item" data-tab="2">add()</div>
+                    <div class="tab-item" data-tab="3">remove()</div>
+                    <div class="tab-item" data-tab="4">contains()</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Currency Converter (SOM ↔ USD ↔ EUR) -->
+    <section class="section">
+        <div class="container">
+            <h3 class="section__title">Конвертер валют (KGS ⇆ USD ⇆ EUR)</h3>
+            <div class="card converter">
+                <div class="converter-grid">
+                    <div>
+                        <label for="som">🇰🇬 KGS (Сом)</label>
+                        <input type="number" id="som" placeholder="0" class="input">
+                    </div>
+                    <div>
+                        <label for="usd">🇺🇸 USD</label>
+                        <input type="number" id="usd" placeholder="0" class="input">
+                    </div>
+                    <div>
+                        <label for="eur">🇪🇺 EUR</label>
+                        <input type="number" id="eur" placeholder="0" class="input">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Card Switcher -->
+    <section class="section">
+        <div class="container">
+            <h3 class="section__title">Переключатель карточек</h3>
+            <div class="card card-switcher">
+                <button class="btn btn-prev" id="btn-prev">← Пред.</button>
+                <div class="card-display" id="card-display">Карточка 1</div>
+                <button class="btn btn-next" id="btn-next">След. →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Weather Widget -->
+    <section class="section">
+        <div class="container">
+            <h3 class="section__title">Погода в любом городе</h3>
+            <div class="card weather-widget">
+                <input type="text" class="cityName input" placeholder="Введите город...">
+                <div class="weather-info">
+                    <h3 class="city">—</h3>
+                    <hr>
+                    <p class="temp">—</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>Made with ❤️ by <strong>Твой Имя</strong> | 2025</p>
+        </div>
+    </footer>
+</div>
+
+<!-- PORTFOLIO MODAL (Send hw) -->
+<div class="modal" id="portfolio-modal">
+    <div class="modal__dialog">
+        <div class="modal__content">
+            <span class="modal__close" id="close-portfolio">&times;</span>
+            <h2 class="modal__title">Моё портфолио</h2>
+            <div class="portfolio">
+                <div class="portfolio__photo">
+                    <img src="../img/photo.jpg" alt="Фото" onerror="this.src='https://via.placeholder.com/150'">
+                </div>
+                <div class="portfolio__info">
+                    <h3>Иван Иванов</h3>
+                    <p><strong>Junior Frontend Developer</strong></p>
+                    <p>HTML, CSS, JavaScript (ES6+), Git</p>
+                    <p>Выполняю все ДЗ на 100%. Готов к стажировке!</p>
+                    <ul>
+                        <li>GitHub: <a href="https://github.com/tvoygithub" target="_blank">github.com/tvoygithub</a></li>
+                        <li>Telegram: <a href="https://t.me/tvoytelegram" target="_blank">@tvoytelegram</a></li>
+                    </ul>
+                    <a href="https://t.me/tvoytelegram" class="btn btn-primary mt-3">Написать в Telegram</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Оригинальная модалка (для пятницы) -->
+<div class="modal" id="contact-modal">
+    <div class="modal_dialog">
+        <div class="modal_content">
+            <div class="modal_close">&times;</div>
+            <div class="modal_title">Мы свяжемся с вами как можно быстрее!</div>
+            <form action="#">
+                <input required placeholder="Ваше имя" name="name" type="text" class="modal_input">
+                <input required placeholder="Ваш номер телефона" name="phone" type="tel" class="modal_input">
+                <button class="btn btn_dark btn_min">Перезвонить мне</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script src="../js/lesson.js"></script>
+<script src="../js/modal.js"></script>
+<script>
+    // Открытие портфолио по кнопке "Send hw"
+    document.getElementById('open-portfolio').addEventListener('click', (e) => {
+        e.preventDefault();
+        document.getElementById('portfolio-modal').classList.add('show');
+    });
+
+    document.getElementById('close-portfolio').addEventListener('click', () => {
+        document.getElementById('portfolio-modal').classList.remove('show');
+    });
+
+    window.addEventListener('click', (e) => {
+        if (e.target === document.getElementById('portfolio-modal')) {
+            document.getElementById('portfolio-modal').classList.remove('show');
+        }
+    });
+</script>
+
+</body>
+</html>
